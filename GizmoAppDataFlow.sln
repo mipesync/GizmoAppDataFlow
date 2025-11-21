@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GizmoAppDataFlow", "GizmoAppDataFlow\GizmoAppDataFlow.csproj", "{D612DF64-F0ED-4D64-8039-42D3882244B9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{8E277678-91AD-493D-8A3D-B79C4A2508DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataInterfaces", "Submodules\DataInterfaces\DataInterfaces\DataInterfaces.csproj", "{5052D9D7-42CE-462C-B09F-7F165E782DF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gizmo.DAL.Entities", "Submodules\Gizmo.DAL.Entities\Gizmo.DAL.Entities.csproj", "{A886D23B-025A-41A6-8BF7-F0DD05B61B9B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gizmo.Shared", "Submodules\Gizmo.Shared\Gizmo.Shared.csproj", "{01424F5B-3C7B-41EB-98E6-7669F922BF31}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gizmo.DAL", "Submodules\Gizmo.DAL\Gizmo.DAL\Gizmo.DAL.csproj", "{1E035E62-A4BB-4809-850B-3BB2772641E7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D612DF64-F0ED-4D64-8039-42D3882244B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D612DF64-F0ED-4D64-8039-42D3882244B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D612DF64-F0ED-4D64-8039-42D3882244B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D612DF64-F0ED-4D64-8039-42D3882244B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5052D9D7-42CE-462C-B09F-7F165E782DF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5052D9D7-42CE-462C-B09F-7F165E782DF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5052D9D7-42CE-462C-B09F-7F165E782DF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5052D9D7-42CE-462C-B09F-7F165E782DF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A886D23B-025A-41A6-8BF7-F0DD05B61B9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A886D23B-025A-41A6-8BF7-F0DD05B61B9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A886D23B-025A-41A6-8BF7-F0DD05B61B9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A886D23B-025A-41A6-8BF7-F0DD05B61B9B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01424F5B-3C7B-41EB-98E6-7669F922BF31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01424F5B-3C7B-41EB-98E6-7669F922BF31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01424F5B-3C7B-41EB-98E6-7669F922BF31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01424F5B-3C7B-41EB-98E6-7669F922BF31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E035E62-A4BB-4809-850B-3BB2772641E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E035E62-A4BB-4809-850B-3BB2772641E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E035E62-A4BB-4809-850B-3BB2772641E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E035E62-A4BB-4809-850B-3BB2772641E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5052D9D7-42CE-462C-B09F-7F165E782DF8} = {8E277678-91AD-493D-8A3D-B79C4A2508DA}
+		{A886D23B-025A-41A6-8BF7-F0DD05B61B9B} = {8E277678-91AD-493D-8A3D-B79C4A2508DA}
+		{01424F5B-3C7B-41EB-98E6-7669F922BF31} = {8E277678-91AD-493D-8A3D-B79C4A2508DA}
+		{1E035E62-A4BB-4809-850B-3BB2772641E7} = {8E277678-91AD-493D-8A3D-B79C4A2508DA}
+	EndGlobalSection
+EndGlobal
